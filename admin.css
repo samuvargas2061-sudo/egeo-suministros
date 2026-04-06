@@ -1,0 +1,47 @@
+body {
+    background-color: #F4F6F7;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #2C3E50;
+}
+.admin-header {
+    background: #003366;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo { font-weight: 800; font-size: 1.2rem; }
+.btn {
+    padding: 8px 16px; border-radius: 6px; border: none; cursor: pointer; font-weight: 600; transition: 0.3s;
+}
+.btn:hover { opacity: 0.9; }
+.btn-primary { background: #48C9B0; color: #003366; }
+.btn-outline { background: transparent; color: white; border: 1px solid white; }
+.btn-danger { background: #FF4757; color: white; padding: 6px 12px; font-size: 0.85rem;}
+.btn-warning { background: #FFC312; color: #000; padding: 6px 12px; font-size: 0.85rem;}
+.btn-block { width: 100%; display: block; }
+.container { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+.panel-section { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); margin-bottom: 2rem; }
+#login-section { max-width: 400px; margin: 4rem auto; }
+.form-group { margin-bottom: 1rem; }
+.form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; font-size: 0.9rem; }
+.form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: inherit;}
+.form-group small { display: block; margin-top: 4px; color: #888; font-size: 0.8rem; }
+.grid-form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+@media(max-width: 600px){ .grid-form { grid-template-columns: 1fr; gap: 1rem; } }
+.full-width { grid-column: 1 / -1; }
+.dashboard-card { margin-bottom: 2rem; }
+.dashboard-card h3 { margin-top: 0; color: #003366; border-bottom: 1px solid #eee; padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.table-responsive { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 600px; }
+table th, table td { padding: 1rem; text-align: left; border-bottom: 1px solid #eee; vertical-align: middle; }
+table th { color: #888; font-size: 0.85rem; text-transform: uppercase; }
+.img-preview { width: 60px; height: 50px; object-fit: contain; background: #eee; border-radius: 4px; }
+.error-msg { color: #FF4757; margin-top: 1rem; text-align: center; }
+.text-center { text-align: center; }
+.mt-4 { margin-top: 2rem; }
+.status-badge { padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase;}
+.status-active { background: #e6f9f0; color: #2ED573; border: 1px solid #2ED573; }
+.status-soldout { background: #ffebee; color: #FF4757; border: 1px solid #FF4757; }

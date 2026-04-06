@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Google Analytics / Etiqueta de Google -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PZC825X8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'GTM-PZC825X8');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGEO Suministros | Soluciones Odontológicas Integrales</title>
+    
+    <!-- SEO & Social Media Meta Tags -->
+    <meta name="description" content="Catálogo digital de EGEO Suministros. Compra insumos dentales de alta calidad al por mayor y detal con envíos rápidos.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="EGEO Suministros Dentales">
+    <meta property="og:description" content="Insumos odontológicos de calidad asegurada. Descubre nuestro catálogo interactivo con 5% de Descuento.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Sticky Header -->
+    <header id="main-header">
+        <!-- Top Banner Promo -->
+        <div class="top-banner">
+            <span class="banner-text">🎉 Domicilio <strong>GRATIS</strong> por compras superiores a $50.000 en Medellín y Área Metropolitana</span>
+        </div>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="./assets/egeo_logo.png" alt="EGEO Logo" id="main-logo" style="height: 40px; display: none;">
+                <span class="logo-text" id="logo-text">EGEO</span>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Tu aliado estratégico en insumos dentales de alta calidad</h1>
+            <p>Distribución confiable para clínicas y consultorios en toda Colombia.</p>
+            <a href="#catalogo" class="btn btn-primary cta-btn">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <!-- Propuesta de Valor -->
+    <section id="nosotros" class="value-prop">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">🏆</div>
+                    <h3>Marcas Certificadas</h3>
+                    <p>Garantía de calidad comprobada en cada material e instrumento dental.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🚀</div>
+                    <h3>Logística Eficiente</h3>
+                    <p>Entregas rápidas, seguras y confiables a nivel nacional.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📞</div>
+                    <h3>Asesoría Técnica</h3>
+                    <p>Soporte personalizado por expertos para todas tus compras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos Reales -->
+    <section id="catalogo" class="catalog">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <div class="catalog-header">
+                <p class="section-subtitle">Aprovecha nuestro <strong>5% de Descuento</strong>. Añade al carrito y cotiza.</p>
+                <input type="text" id="search-input" class="search-bar" placeholder="🔍 Buscar productos (ej: placa, guantes, eyectores)...">
+            </div>
+
+            <!-- Category Filters -->
+            <div class="category-filters" id="category-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="General">General</button>
+                <button class="filter-btn" data-filter="Bioseguridad">Bioseguridad</button>
+                <button class="filter-btn" data-filter="Instrumental">Instrumental</button>
+                <button class="filter-btn" data-filter="Ortodoncia">Ortodoncia</button>
+                <button class="filter-btn" data-filter="Descartables">Descartables</button>
+                <button class="filter-btn" data-filter="Equipos">Equipos</button>
+            </div>
+            
+            <div class="products-grid" id="products-grid">
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Placa+0.60" alt="Placa 0.60"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Placa 0.60</h3>
+                        <div class="price-container">
+                            <span class="old-price">$4,000</span>
+                            <span class="new-price">$3,800</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Placa 0.60"
+                            data-price="3800">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Placa+0.40" alt="Placa 0.40"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Placa 0.40</h3>
+                        <div class="price-container">
+                            <span class="old-price">$3,000</span>
+                            <span class="new-price">$2,800</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Placa 0.40"
+                            data-price="2800">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Eyectores" alt="Eyectores"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Eyectores</h3>
+                        <div class="price-container">
+                            <span class="old-price">$22,000</span>
+                            <span class="new-price">$20,900</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Eyectores"
+                            data-price="20900">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge highlight-badge">Super Dto</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Papel+Crepado"
+                            alt="Papel crepado para esterilizar" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Papel crepado para esterilizar</h3>
+                        <div class="price-container">
+                            <span class="old-price">$105,000</span>
+                            <span class="new-price highlighted">$99,700</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Papel crepado"
+                            data-price="99700">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Banda+Matrices"
+                            alt="Banda matrices 0.05 x 5m" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Banda matrices 0.05 x 5m</h3>
+                        <div class="price-container">
+                            <span class="old-price">$16,500</span>
+                            <span class="new-price">$15,600</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Banda matrices 0.05 x 5m"
+                            data-price="15600">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge highlight-badge">Super Dto</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Pelicula+Periapical"
+                            alt="Película periapical" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Película periapical</h3>
+                        <div class="price-container">
+                            <span class="old-price">$298,000</span>
+                            <span class="new-price highlighted">$283,100</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Película periapical"
+                            data-price="283100">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Tiras+Abrasivas"
+                            alt="Tiras abrasivas de poliéster" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tiras abrasivas de poliéster</h3>
+                        <div class="price-container">
+                            <span class="old-price">$29,500</span>
+                            <span class="new-price">$28,000</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn"
+                            data-name="Tiras abrasivas de poliéster" data-price="28000">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge highlight-badge">Super Dto</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Newcaina+2%25" alt="Newcaína 2%"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Newcaína 2%</h3>
+                        <div class="price-container">
+                            <span class="old-price">$78,000</span>
+                            <span class="new-price highlighted">$74,100</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Newcaína 2%"
+                            data-price="74100">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Agujas+Dentales"
+                            alt="Agujas dentales largas y cortas" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Agujas dentales largas y cortas</h3>
+                        <div class="price-container">
+                            <span class="old-price">$28,000</span>
+                            <span class="new-price">$26,600</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn"
+                            data-name="Agujas dentales largas y cortas" data-price="26600">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge highlight-badge">Super Dto</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Guantes+Latex" alt="Guantes látex"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Guantes látex</h3>
+                        <div class="price-container">
+                            <span class="old-price">$18,000</span>
+                            <span class="new-price highlighted">$16,000</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Guantes látex"
+                            data-price="16000">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Guantes+Nitrilo"
+                            alt="Guantes de nitrilo" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Guantes de nitrilo</h3>
+                        <div class="price-container">
+                            <span class="old-price">$21,000</span>
+                            <span class="new-price">$20,000</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Guantes de nitrilo"
+                            data-price="20000">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Tapabocas+x50"
+                            alt="Caja tapabocas x50" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Caja tapabocas x50</h3>
+                        <div class="price-container">
+                            <span class="old-price">$12,000</span>
+                            <span class="new-price">$11,000</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Caja tapabocas x50"
+                            data-price="11000">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Glutacides+1L"
+                            alt="Glutacides 1 litro" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Glutacides 1 litro</h3>
+                        <div class="price-container">
+                            <span class="old-price">$18,000</span>
+                            <span class="new-price">$17,000</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Glutacides 1 litro"
+                            data-price="17000">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Glutacides+Galon"
+                            alt="Glutacides galón" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Glutacides galón</h3>
+                        <div class="price-container">
+                            <span class="old-price">$39,000</span>
+                            <span class="new-price">$37,000</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Glutacides galón"
+                            data-price="37000">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Placa+0.80" alt="Placa 0.80"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Placa 0.80</h3>
+                        <div class="price-container">
+                            <span class="old-price">$5,000</span>
+                            <span class="new-price">$4,500</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Placa 0.80"
+                            data-price="4500">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Baberos+x12" alt="Baberos x 12 und"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Baberos x 12 und</h3>
+                        <div class="price-container">
+                            <span class="old-price">$7,200</span>
+                            <span class="new-price">$6,800</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Baberos x 12 und"
+                            data-price="6800">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Gorro+Oruga"
+                            alt="Gorro oruga desechable" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Gorro oruga desechable</h3>
+                        <div class="price-container">
+                            <span class="old-price">$18,000</span>
+                            <span class="new-price">$17,000</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Gorro oruga desechable"
+                            data-price="17000">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Pasta+Profilactica"
+                            alt="Pasta profiláctica" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Pasta profiláctica</h3>
+                        <div class="price-container">
+                            <span class="old-price">$13,000</span>
+                            <span class="new-price">$12,500</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Pasta profiláctica"
+                            data-price="12500">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Zonident+120ml" alt="Zonident 120 ml"
+                            loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Zonident 120 ml</h3>
+                        <div class="price-container">
+                            <span class="old-price">$6,000</span>
+                            <span class="new-price">$5,500</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Zonident 120 ml"
+                            data-price="5500">Añadir al carrito</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-badge">-5%</div>
+                    <div class="img-wrapper">
+                        <img src="https://placehold.co/400x300/003366/FFFFFF?text=Detergente"
+                            alt="Detergente multienzimático" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <h3>Detergente multienzimático</h3>
+                        <div class="price-container">
+                            <span class="old-price">$26,000</span>
+                            <span class="new-price">$24,700</span>
+                        </div>
+                        <button class="btn btn-outline btn-block add-to-cart-btn" data-name="Detergente multienzimático"
+                            data-price="24700">Añadir al carrito</button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contáctanos -->
+    <section id="contacto" class="contact">
+        <div class="container contact-wrapper">
+            <div class="contact-info">
+                <h2 class="section-title text-left">Hablemos de tu próximo pedido</h2>
+                <p>Escríbenos para recibir atención personalizada o cotizar. Garantizamos respuesta rápida.</p>
+                <ul class="contact-details">
+                    <li>📍 CLL 72 # 52A - 109, Santa Maria II, Itagüi, Antioquia</li>
+                    <li>📧 egeosuministrosdentales@gmail.com</li>
+                    <li>📞 +57 300 966 0897</li>
+                </ul>
+            </div>
+            <div class="contact-form">
+                <form id="order-form">
+                    <div class="form-group">
+                        <label for="name">Nombre / Clínica</label>
+                        <input type="text" id="name" required placeholder="Ej: Dra. María López - Clínica Sonrisas">
+                    </div>
+                    <div class="form-group">
+                        <label for="city">Ciudad</label>
+                        <input type="text" id="city" required placeholder="Ej: Medellín">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono / Celular</label>
+                        <input type="tel" id="phone" required placeholder="Ej: 300 123 4567">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje o Pedido</label>
+                        <textarea id="message" rows="4" required
+                            placeholder="Me interesa cotizar material de ortodoncia..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>EGEO</h2>
+                <p>Suministros Dentales</p>
+            </div>
+            <div class="footer-links">
+                <p>&copy; 2026 EGEO Suministros Dentales. Todos los derechos reservados.</p>
+                <p>NIT: 1028140439-2</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón FLotante de WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=573009660897&text=Hola,%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20productos."
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat en WhatsApp">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="white">
+            <path
+                d="M16 2a13 13 0 0 0-10.9 20.1L3.3 28.7l6.8-1.8A13 13 0 1 0 16 2zm0 2.2a10.8 10.8 0 0 1 9.2 16.4l-.4.6-4.5 1.2 1.2-4.3.6-.5c1.8-1.5 2.8-3.7 2.8-6.1A10.8 10.8 0 0 0 16 4.2zM11.5 9c-.2 0-.6 0-.9.3-.3.3-1.1 1-1.1 2.6s1.1 3 1.3 3.3c.2.3 2.2 3.6 5.5 4.9 2.5 1 2.9.8 3.5.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.7-.4-.3-.2-2-.9-2.3-1-.2-.1-.4-.2-.6.1-.2.3-.9 1-.1 1.2.9.2 1.1.2 1.3.1.2-.1.5-.7.8-1.5z" />
+        </svg>
+    </a>
+
+    <!-- Carrito Sidebar & Overlay -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <div style="display:flex; gap:15px; align-items:center;">
+                <button id="clear-cart-btn" style="background:none; border:none; color:#E53E3E; font-size:0.85rem; cursor:pointer; text-decoration:underline; display:none; padding:0;">Vaciar</button>
+                <button id="close-cart-btn" class="close-cart-btn" aria-label="Cerrar Carrito">&times;</button>
+            </div>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items generados por JS -->
+            <p class="empty-cart-msg">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-primary btn-block" disabled>Solicitar Cotización</button>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="modal-overlay">
+        <div class="modal-wrapper">
+            <button class="close-modal-btn" id="close-modal-btn">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Producto">
+                </div>
+                <div class="modal-info">
+                    <div id="modal-badge-container"></div>
+                    <h3 id="modal-title">Nombre</h3>
+                    <div class="price-container" id="modal-prices">
+                        <span id="modal-price" class="new-price"></span>
+                    </div>
+                    <div class="modal-desc-container">
+                        <h4>Detalles del Producto</h4>
+                        <p class="modal-desc" id="modal-desc">Descripción detallada...</p>
+                    </div>
+                    <button class="btn btn-primary btn-block add-to-cart-btn" id="modal-add-btn">Añadir al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Botón Flotante del Carrito -->
+    <button id="floating-cart-btn" class="floating-cart-btn" aria-label="Ver Carrito">
+        🛒
+        <span id="cart-count" class="cart-count">0</span>
+    </button>
+
+    <!-- Firebase Compat SDK y Config -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

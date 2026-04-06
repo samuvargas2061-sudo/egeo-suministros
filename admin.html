@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración | EGEO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+
+    <!-- Firebase Compat SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+    <!-- Header Panel -->
+    <header class="admin-header">
+        <div class="logo">EGEO ADMIN PANEL</div>
+        <button id="logout-btn" class="btn btn-outline" style="display: none;">Cerrar Sesión</button>
+    </header>
+
+    <div class="container">
+        <!-- Login Section -->
+        <div id="login-section" class="panel-section active">
+            <h2>Ingreso Privado</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Usuario / Correo</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label>Contraseña</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+                <div id="login-error" class="error-msg"></div>
+            </form>
+        </div>
+
+        <!-- Dashboard Section -->
+        <div id="dashboard-section" class="panel-section" style="display: none;">
+            
+            <!-- Inyectar Catálogo -->
+            <div class="dashboard-card text-center" id="seed-card">
+                <button id="inject-seed-data" class="btn btn-warning">Inyectar todos los productos de prueba a la base de datos (Clic 1 sola vez)</button>
+                <div style="margin-top: 10px;"><small>Usa este botón una sola vez para subir automáticamente todos los modelos de prueba. Luego podrás editarlos o eliminarlos.</small></div>
+            </div>
+
+            <!-- Crear Nuevo Producto -->
+            <div class="dashboard-card">
+                <h3 id="form-title">Gestión de Producto</h3>
+                <form id="add-product-form" class="grid-form">
+                    <div class="form-group">
+                        <label>Nombre del Producto</label>
+                        <input type="text" id="prod-name" required placeholder="Ej: Guantes de Nitrilo">
+                    </div>
+                    <div class="form-group">
+                        <label>Precio Anterior (tachado) - Opcional</label>
+                        <input type="number" id="prod-old-price" placeholder="Ej: 21000">
+                    </div>
+                    <div class="form-group">
+                        <label>Precio Actual</label>
+                        <input type="number" id="prod-price" required placeholder="Ej: 20000">
+                    </div>
+                    <div class="form-group">
+                        <label>URL de la Imagen</label>
+                        <input type="url" id="prod-image" required placeholder="https://ejemplo.com/foto.jpg">
+                        <small>Usa enlaces a fotos o placeholders</small>
+                    </div>
+                    <div class="form-group">
+                        <label>Categoría</label>
+                        <select id="prod-category" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: inherit;">
+                            <option value="General">General</option>
+                            <option value="Bioseguridad">Bioseguridad</option>
+                            <option value="Instrumental">Instrumental</option>
+                            <option value="Ortodoncia">Ortodoncia</option>
+                            <option value="Descartables">Descartables</option>
+                            <option value="Equipos">Equipos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Etiqueta / Badge (Ej: -5%, Super Dto) - Opcional</label>
+                        <input type="text" id="prod-badge" placeholder="-5%">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Descripción / Detalles Técnicos</label>
+                        <textarea id="prod-desc" rows="3" placeholder="Ej: Material de acero inoxidable, caja x 50 unidades..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: inherit; resize: vertical;"></textarea>
+                    </div>
+                    <div class="form-group full-width" style="display:flex; gap:10px;">
+                        <button type="submit" class="btn btn-primary" id="submit-product-btn">Registrar Producto</button>
+                        <button type="button" class="btn btn-outline" id="cancel-edit-btn" style="display:none; color: #003366; border-color: #003366;">Cancelar Edición</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Listado de Productos -->
+            <div class="dashboard-card">
+                <h3>Inventario Actual</h3>
+                <div class="table-responsive">
+                    <table id="products-table">
+                        <thead>
+                            <tr>
+                                <th>Imagen</th>
+                                <th>Nombre</th>
+                                <th>Precio</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-tbody">
+                            <!-- Productos dinámicos -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="mt-4 text-center">
+                <a href="index.html" class="btn btn-outline" target="_blank">Ver tienda en vivo</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="firebase-config.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
